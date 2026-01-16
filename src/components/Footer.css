@@ -1,0 +1,73 @@
+.main-footer {
+    background-color: #ffffff;
+    padding: 80px 20px 40px 20px;
+    font-family: 'Inter', sans-serif;
+    border-top: 1px solid #f0f0f0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.footer-column h4 {
+    font-size: 13px;
+    color: #999;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Стиль для кожного пункту меню */
+.footer-link {
+    display: block;
+    width: fit-content; /* Щоб padding працював коректно */
+    font-size: 15px;
+    color: #444;
+    padding: 4px 8px;    /* Відступи для фону */
+    margin-left: -8px;   /* Компенсація паддінгу, щоб текст залишався в лінію */
+    margin-bottom: 8px;
+    border-radius: 6px;  /* Закруглення фону як на скріншоті */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+/* Ефект при наведенні — саме те, що ви просили */
+.footer-link:hover {
+    background-color: #f0f0f0; /* Світло-сірий фон */
+    color: #000;              /* Текст стає чорним */
+}
+
+.footer-bottom {
+    padding-top: 40px;
+    border-top: 1px solid #f9f9f9;
+    font-size: 14px;
+    color: #888;
+}
+
+@media (max-width: 992px) {
+    .footer-columns { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+    .footer-columns { grid-template-columns: 1fr; }
+    .footer-column { text-align: left; }
+}

@@ -1,0 +1,103 @@
+.trusted-by {
+  padding: 60px 0;
+  background-color: #fff;
+  overflow: hidden; /* Щоб логотипи не вилазили за край екрана */
+}
+
+.trusted-title {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #999;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+/* Контейнер, який обрізає все зайве */
+.marquee-container {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Стрічка, що рухається */
+.marquee-content {
+  display: flex;
+  gap: 80px; /* Відстань між логотипами */
+  animation: scroll-left 30s linear infinite; /* 30s - швидкість руху */
+}
+
+.marquee-container:hover .marquee-content {
+  animation-play-state: paused;
+  cursor: pointer; /* Додаємо вказівник, щоб було зрозуміло, що елемент інтерактивний */
+}
+
+.logo-item {
+  flex-shrink: 0; /* Щоб логотипи не стискалися */
+}
+
+.logo-item img {
+  height: 40px; /* Висота логотипів */
+  width: auto;
+  filter: grayscale(100%); /* Робимо логотипи сірими, як на Coolors */
+  opacity: 0.6;
+  transition: opacity 0.3s, filter 0.3s;
+}
+
+.logo-item img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* Магія нескінченної анімації */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); /* Рухаємо на половину довжини дубльованого масиву */
+  }
+}
+
+/* --- АДАПТАЦІЯ --- */
+
+/* Планшети (до 1024px) */
+@media (max-width: 1024px) {
+  .marquee-content {
+    gap: 60px; /* Зменшуємо відстань між лого */
+    animation-duration: 25s; /* Трохи швидше, бо шлях коротший */
+  }
+  
+  .logo-item img {
+    height: 35px; /* Зменшуємо логотипи */
+  }
+}
+
+/* Мобільні пристрої (до 768px) */
+@media (max-width: 768px) {
+  .trusted-by {
+    padding: 50px 0; /* Менші відступи секції */
+  }
+
+  .trusted-title {
+    font-size: 12px;
+    margin-bottom: 30px;
+  }
+
+  .marquee-content {
+    gap: 40px;
+    animation-duration: 20s; /* На маленьких екранах 20-15с виглядає краще */
+  }
+
+  .logo-item img {
+    height: 28px; /* Ще менші лого для телефонів */
+  }
+  
+  /* На мобільних можна вимкнути зупинку при наведенні, 
+     бо там немає курсора (hover спрацьовує при натисканні) */
+  .marquee-container:hover .marquee-content {
+    animation-play-state: running; 
+  }
+}

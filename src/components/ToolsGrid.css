@@ -1,0 +1,87 @@
+.tools-section {
+  padding: 80px 60px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.tools-main-title {
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+  gap: 30px;
+}
+
+.tool-card {
+  background-color: var(--tool-bg-color); 
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+.tool-card h3 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: var(--tool-color); 
+}
+
+.tool-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.tool-footer {
+  margin-top: 30px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--tool-color);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* --- ЕФЕКТ ПРИ НАВЕДЕННІ --- */
+.tool-card:hover {
+  transform: scale(1.03); /* Збільшення */
+  background-color: var(--tool-color); 
+}
+
+.tool-card:hover h3,
+.tool-card:hover p,
+.tool-card:hover .tool-footer {
+  color: #ffffff; 
+}
+
+/* Адаптація */
+@media (max-width: 1024px) {
+  .tools-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 колонки на планшетах */
+  }
+}
+
+@media (max-width: 768px) {
+  .tools-section {
+    padding: 40px 20px;
+  }
+  .tools-grid {
+    grid-template-columns: 1fr; /* 1 колонка на мобільних */
+  }
+  .tool-card {
+    padding: 30px;
+    min-height: auto;
+  }
+}

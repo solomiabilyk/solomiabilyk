@@ -1,0 +1,36 @@
+.color-page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.main-color-preview {
+    width: 100%;
+    height: 400px; /* Замість 100vh робимо фіксовану висоту */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.preview-hex {
+    font-size: 80px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.3); /* Текст всередині блоку */
+}
+
+/* Стилі для таблиці Conversion */
+.conversion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.conversion-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}

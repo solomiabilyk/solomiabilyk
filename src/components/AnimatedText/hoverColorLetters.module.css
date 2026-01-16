@@ -1,0 +1,33 @@
+.container {
+    height: auto; 
+    font-size: 70px;
+    width: 100%;
+    font-weight: bolder;
+    display: flex;
+    flex-wrap: wrap;
+    line-height: 1.1;
+}
+
+.word {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.spacer {
+    display: inline-block;
+    width: 0.25em;
+}
+
+.letter.anim_color {
+    animation-name: letter-shake;
+    animation-duration: 2s;
+    animation-fill-mode: both;
+}
+
+@keyframes letter-shake {
+  0% { transform: skewX(0deg); color: var(--default-color); }
+  25% { transform: skewX(-10deg); }
+  50% { transform: skewX(10deg); color: var(--color); }
+  75% { transform: skewX(-15deg); } 
+  100% { transform: skewX(0deg); color: var(--default-color); }
+}
