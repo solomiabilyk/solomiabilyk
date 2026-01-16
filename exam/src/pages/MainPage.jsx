@@ -8,7 +8,6 @@ import UsefulResources from '../components/UsefulResources';
 import PluginsAndApps from '../components/PluginsAndApps';
 import HeroSlogan from '../components/HeroSlogan';
 import Footer from '../components/Footer';
-// Тут пізніше додамо інші компоненти (TrustedBy, FeatureGrid тощо)
 
 const MainPage = () => {
   return (

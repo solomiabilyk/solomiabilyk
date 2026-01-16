@@ -28,13 +28,11 @@ const Header = () => {
         <button className="nav-btn go-pro">Go Pro</button>
         <div className="divider"></div>
         <div className="nav-btn sign-in">
-          {/* Кнопка входу */}
           <Link to="/login" className="btn-signin" style={{ color: 'black', textDecoration: 'none' }}>
             Sign in
           </Link>
         </div>
         <div className="nav-btn sign-up"> 
-          {/* Кнопка реєстрації */}
           <Link to="/signup" className="btn-signup" style={{ color: '#ffffff', textDecoration: 'none' }}>
             Sign up
           </Link>

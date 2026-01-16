@@ -1,8 +1,5 @@
 import { ColorPaletteGenerator } from '@martinlaxenaire/color-palette-generator';
 
-/**
- * Генерує масив випадкових HEX-кольорів
- */
 export const getRandomPalette = (count = 5) => {
     try {
         const generator = new ColorPaletteGenerator();
@@ -13,9 +10,7 @@ export const getRandomPalette = (count = 5) => {
     }
 };
 
-/**
- * Створює розподілену палітру на основі базового кольору
- */
+
 export const getPalette = (colorHex, count = 6) => {
     try {
         const hex = colorHex.startsWith('#') ? colorHex : `#${colorHex}`;
@@ -33,19 +28,13 @@ export const getPalette = (colorHex, count = 6) => {
     }
 };
 
-/**
- * ДОДАНО: Конвертує HEX у різні формати (RGB, CMYK, HSL, HSB)
- * Саме цієї функції вам не вистачало для ColorDetailPage!
- */
 export const getColorFormats = (hex) => {
     const cleanedHex = hex.replace('#', '');
     
-    // HEX to RGB
     const r = parseInt(cleanedHex.substring(0, 2), 16);
     const g = parseInt(cleanedHex.substring(2, 4), 16);
     const b = parseInt(cleanedHex.substring(4, 6), 16);
 
-    // RGB to CMYK
     let c = 1 - (r / 255);
     let m = 1 - (g / 255);
     let y = 1 - (b / 255);
@@ -60,7 +49,6 @@ export const getColorFormats = (hex) => {
     }
     k = Math.round(k * 100);
 
-    // RGB to HSL
     const rNorm = r / 255, gNorm = g / 255, bNorm = b / 255;
     const max = Math.max(rNorm, gNorm, bNorm), min = Math.min(rNorm, gNorm, bNorm);
     let h, s, l = (max + min) / 2;

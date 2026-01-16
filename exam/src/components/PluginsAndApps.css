@@ -21,7 +21,6 @@
 
 .apps-grid {
     display: grid;
-    /* Три колонки на великих екранах */
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
@@ -30,7 +29,7 @@
     background-color: #ffffff;
     padding: 20px 20px;
     border-radius: 12px;
-    border: 1px solid #e0e0e0; /* Тонка світла рамка */
+    border: 1px solid #e0e0e0; 
     display: flex;
     align-items: center;
     justify-content: center;
@@ -44,8 +43,8 @@
 }
 
 .app-card span {
-    font-size: 42px; /* Дуже великий текст */
-    font-weight: 900; /* Максимальна жирність */
+    font-size: 42px; 
+    font-weight: 900; 
     color: #000000;
     letter-spacing: -1.5px;
 }

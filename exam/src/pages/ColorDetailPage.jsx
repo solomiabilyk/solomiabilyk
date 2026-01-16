@@ -8,7 +8,6 @@ const ColorDetailPage = () => {
     const cleanHex = useMemo(() => colorHex ? colorHex.replace('#', '').trim() : '317873', [colorHex]);
     const hexWithHash = `#${cleanHex}`;
 
-    // Функція для вибору рандомного опису
     const randomDescription = useMemo(() => {
         const texts = [
             "This unique shade captures a moment of creative inspiration, perfect for modern digital interfaces and artistic balanced layouts.",
@@ -17,7 +16,7 @@ const ColorDetailPage = () => {
             "A distinctive color choice that stands out with its own character, helping you create memorable and engaging user experiences."
         ];
         return texts[Math.floor(Math.random() * texts.length)];
-    }, [cleanHex]); // змінюється тільки якщо змінюється колір
+    }, [cleanHex]); 
 
     const formats = useMemo(() => {
         try {
@@ -29,14 +28,12 @@ const ColorDetailPage = () => {
 
     return (
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '120px 20px 60px 20px', fontFamily: 'sans-serif', color: '#111' }}>
-            {/* Хлібні крихти без назви кольору */}
             <nav style={{ fontSize: '14px', color: '#888', marginBottom: '30px' }}>
                 <Link to="/" style={{ color: '#888', textDecoration: 'none' }}>Colors</Link>
                 <span style={{ margin: '0 10px' }}>›</span>
                 <strong>Color Details</strong> 
             </nav>
 
-            {/* Заголовок (тільки HEX) та рандомний опис */}
             <header style={{ marginBottom: '50px' }}>
                 <h1 style={{ fontSize: '64px', fontWeight: '800', margin: '0 0 20px 0' }}>#{cleanHex.toUpperCase()}</h1>
                 <p style={{ fontSize: '20px', color: '#555', maxWidth: '600px', lineHeight: '1.5' }}>
@@ -44,7 +41,6 @@ const ColorDetailPage = () => {
                 </p>
             </header>
 
-            {/* Великий блок кольору */}
             <section style={{ 
                 backgroundColor: hexWithHash, 
                 width: '100%', 
@@ -60,7 +56,6 @@ const ColorDetailPage = () => {
                 </span>
             </section>
 
-            {/* Conversion */}
             <section>
                 <h2 style={{ fontSize: '32px', fontWeight: '700', marginBottom: '40px' }}>Conversion</h2>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px' }}>

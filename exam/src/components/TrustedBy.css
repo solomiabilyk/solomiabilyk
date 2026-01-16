@@ -1,7 +1,7 @@
 .trusted-by {
   padding: 60px 0;
   background-color: #fff;
-  overflow: hidden; /* Щоб логотипи не вилазили за край екрана */
+  overflow: hidden; 
 }
 
 .trusted-title {
@@ -14,7 +14,6 @@
   margin-bottom: 40px;
 }
 
-/* Контейнер, який обрізає все зайве */
 .marquee-container {
   display: flex;
   width: 100%;
@@ -22,26 +21,25 @@
   position: relative;
 }
 
-/* Стрічка, що рухається */
 .marquee-content {
   display: flex;
-  gap: 80px; /* Відстань між логотипами */
-  animation: scroll-left 30s linear infinite; /* 30s - швидкість руху */
+  gap: 80px;
+  animation: scroll-left 30s linear infinite; 
 }
 
 .marquee-container:hover .marquee-content {
   animation-play-state: paused;
-  cursor: pointer; /* Додаємо вказівник, щоб було зрозуміло, що елемент інтерактивний */
+  cursor: pointer; 
 }
 
 .logo-item {
-  flex-shrink: 0; /* Щоб логотипи не стискалися */
+  flex-shrink: 0; 
 }
 
 .logo-item img {
-  height: 40px; /* Висота логотипів */
+  height: 40px; 
   width: auto;
-  filter: grayscale(100%); /* Робимо логотипи сірими, як на Coolors */
+  filter: grayscale(100%); 
   opacity: 0.6;
   transition: opacity 0.3s, filter 0.3s;
 }
@@ -51,13 +49,12 @@
   opacity: 1;
 }
 
-/* Магія нескінченної анімації */
 @keyframes scroll-left {
   0% {
     transform: translateX(0);
   }
   100% {
-    transform: translateX(-50%); /* Рухаємо на половину довжини дубльованого масиву */
+    transform: translateX(-50%); 
   }
 }
 
@@ -66,19 +63,19 @@
 /* Планшети (до 1024px) */
 @media (max-width: 1024px) {
   .marquee-content {
-    gap: 60px; /* Зменшуємо відстань між лого */
-    animation-duration: 25s; /* Трохи швидше, бо шлях коротший */
+    gap: 60px;
+    animation-duration: 25s; 
   }
   
   .logo-item img {
-    height: 35px; /* Зменшуємо логотипи */
+    height: 35px; 
   }
 }
 
 /* Мобільні пристрої (до 768px) */
 @media (max-width: 768px) {
   .trusted-by {
-    padding: 50px 0; /* Менші відступи секції */
+    padding: 50px 0; 
   }
 
   .trusted-title {
@@ -88,15 +85,14 @@
 
   .marquee-content {
     gap: 40px;
-    animation-duration: 20s; /* На маленьких екранах 20-15с виглядає краще */
+    animation-duration: 20s; 
   }
 
   .logo-item img {
-    height: 28px; /* Ще менші лого для телефонів */
+    height: 28px; 
   }
   
-  /* На мобільних можна вимкнути зупинку при наведенні, 
-     бо там немає курсора (hover спрацьовує при натисканні) */
+
   .marquee-container:hover .marquee-content {
     animation-play-state: running; 
   }

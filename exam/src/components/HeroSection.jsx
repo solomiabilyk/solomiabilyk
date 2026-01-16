@@ -8,7 +8,6 @@ const HeroSection = () => {
   const navigate = useNavigate();
   const rainbowColors = ['#e95d5dff', '#f6bb81ff', '#f8f874ff', '#84f784ff', '#8888f4ff', '#c895edff', '#8bdfedff'];
   
-  // Палітра, що змінюється щосекунди
   const [palette, setPalette] = useState(['#f89b86ff', '#a7f4b5ff', '#96a7f5ff', '#ea9defff', '#9ef7f1ff']);
 
   const getRandomColor = () => `#${Math.floor(Math.random()*16777215).toString(16).padStart(6, '0')}`;
@@ -30,7 +29,6 @@ const HeroSection = () => {
             colors={rainbowColors} 
           />
 
-          {/* Нахилена картинка */}
           <div className="slanted-image-container">
             <img 
                 src="/and_much_more.svg" 
@@ -53,7 +51,6 @@ const HeroSection = () => {
       </div>
 
       <div className="hero-visuals">
-        {/* Динамічна палітра */}
         <div className="dynamic-palette">
           {palette.map((color, index) => (
             <div key={index} className="palette-strip" style={{ backgroundColor: color }}></div>

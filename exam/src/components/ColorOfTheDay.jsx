@@ -8,11 +8,9 @@ const ColorOfTheDay = () => {
   const [todayColor, setTodayColor] = useState(null);
 
   useEffect(() => {
-    // 1. Генеруємо 1 випадковий колір за допомогою вашої бібліотеки
     const randomHexArray = getRandomPalette(1); 
-    const hex = randomHexArray[0].replace('#', ''); // Прибираємо решітку для URL
+    const hex = randomHexArray[0].replace('#', ''); 
 
-    // 2. Список випадкових описів, щоб вони теж змінювалися
     const descriptions = [
       "A moody shade that breathes tranquility, blending adventure and depth.",
       "A vibrant and energetic tone designed to spark your creative projects.",
@@ -22,15 +20,14 @@ const ColorOfTheDay = () => {
     
     const randomDescription = descriptions[Math.floor(Math.random() * descriptions.length)];
 
-    // 3. Оновлюємо стан
     setTodayColor({
       hex: hex,
-      name: "Daily Inspiration", // Можна замінити на динамічну назву пізніше
+      name: "Daily Inspiration", 
       description: randomDescription
     });
-  }, []); // [] означає, що код спрацює один раз при завантаженні сторінки
+  }, []); 
 
-  if (!todayColor) return null; // Поки колір генерується, нічого не рендеримо
+  if (!todayColor) return null; 
 
   return (
     <section className="color-day-section">
@@ -42,7 +39,6 @@ const ColorOfTheDay = () => {
           </p>
         </div>
 
-        {/* Картка, яка веде на сторінку /colors/HEX */}
         <div className="color-card" onClick={() => navigate(`/colors/${todayColor.hex}`)}>
           <p className="card-label">COLOR OF THE DAY</p>
           <div className="card-content">

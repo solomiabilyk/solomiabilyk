@@ -14,7 +14,7 @@
 
 .tools-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+  grid-template-columns: repeat(3, 1fr); 
   gap: 30px;
 }
 
@@ -56,7 +56,7 @@
 
 /* --- ЕФЕКТ ПРИ НАВЕДЕННІ --- */
 .tool-card:hover {
-  transform: scale(1.03); /* Збільшення */
+  transform: scale(1.03); 
   background-color: var(--tool-color); 
 }
 
@@ -69,7 +69,7 @@
 /* Адаптація */
 @media (max-width: 1024px) {
   .tools-grid {
-    grid-template-columns: repeat(2, 1fr); /* 2 колонки на планшетах */
+    grid-template-columns: repeat(2, 1fr); 
   }
 }
 
@@ -78,7 +78,7 @@
     padding: 40px 20px;
   }
   .tools-grid {
-    grid-template-columns: 1fr; /* 1 колонка на мобільних */
+    grid-template-columns: 1fr; 
   }
   .tool-card {
     padding: 30px;

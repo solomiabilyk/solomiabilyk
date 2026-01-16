@@ -22,10 +22,9 @@ const SignupPage = () => {
               type={showPassword ? "text" : "password"} 
               placeholder="Password" 
               className="auth-input" 
-              style={{ paddingRight: '40px' }} // Місце для іконки
+              style={{ paddingRight: '40px' }} 
             />
             
-            {/* Кнопка-око */}
             <span 
               onClick={togglePasswordVisibility}
               style={{ 
@@ -34,10 +33,10 @@ const SignupPage = () => {
                 top: '15px', 
                 cursor: 'pointer',
                 fontSize: '18px',
-                userSelect: 'none' // Щоб не виділялося як текст
+                userSelect: 'none' 
               }}
             >
-              {showPassword ? '👁️' : '🔒'} {/* Змінюємо іконку теж */}
+              {showPassword ? '👁️' : '🔒'} 
             </span>
         </div>
 

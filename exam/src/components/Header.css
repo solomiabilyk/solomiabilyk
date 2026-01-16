@@ -13,13 +13,11 @@
   z-index: 1000;
 }
 
-/* Логотип */
 .logo img {
   height: 28px;
   cursor: pointer;
 }
 
-/* Контейнер з кнопками */
 .nav-container {
   display: flex;
   align-items: center;
@@ -83,7 +81,7 @@
 
   /* Випадаюче меню */
   .nav-container {
-    display: none; /* Ховаємо звичайну навігацію */
+    display: none; 
     flex-direction: column;
     position: absolute;
     top: 64px;
@@ -96,11 +94,11 @@
   }
 
   .nav-container.nav-open {
-    display: flex; /* Показуємо при кліку */
+    display: flex; 
   }
 
   .divider {
-    display: none; /* Риска не потрібна у вертикальному списку */
+    display: none; 
   }
 }
 

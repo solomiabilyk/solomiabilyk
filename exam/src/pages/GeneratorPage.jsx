@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import './GeneratorPage.css';
 
-// 1. Фіксований набір з 20 кольорів
 const MY_COLORS = [
     '#faa794ff', '#9df9aeff', '#97a8f5ff', '#bf68c5ff', '#f37dbcff', 
     '#8dfff9ff', '#f4f89fff', '#efb990ff', '#c6a0f7ff', '#9bf2c1ff',
@@ -10,7 +9,6 @@ const MY_COLORS = [
 ];
 
 const GeneratorPage = () => {
-    // 2. Початковий стан: два випадкових кольори
     const [colors, setColors] = useState(() => {
         const first = MY_COLORS[Math.floor(Math.random() * MY_COLORS.length)];
         const second = MY_COLORS[Math.floor(Math.random() * MY_COLORS.length)];
@@ -20,7 +18,6 @@ const GeneratorPage = () => {
         ];
     });
 
-    // Оновлення кольорів при натисканні пробілу
     const getRandomFromList = useCallback(() => {
         setColors(prev => prev.map(col => ({
             ...col,
@@ -39,7 +36,6 @@ const GeneratorPage = () => {
         return () => window.removeEventListener('keydown', handleKeyDown);
     }, [getRandomFromList]);
 
-    // 3. Метод змішування кольорів (без Alpha-каналу для розрахунку)
     const mixColors = (color1, color2) => {
         const c1 = color1.replace('#', '').substring(0, 6);
         const c2 = color2.replace('#', '').substring(0, 6);
@@ -60,7 +56,6 @@ const GeneratorPage = () => {
         return `#${toHex(r)}${toHex(g)}${toHex(b)}ff`.toUpperCase();
     };
 
-    // 4. Додавання кольору між існуючими (max 7)
     const handleAddBetween = (index) => {
         if (colors.length >= 7) return;
 
@@ -86,7 +81,6 @@ const GeneratorPage = () => {
                     className="color-column" 
                     style={{ backgroundColor: color.hex }}
                 >
-                    {/* Іконки дій (з'являються при hover) */}
                     <div className="color-actions">
                         <div className="icon">✕</div>
                         <div className="icon">田</div>
@@ -103,13 +97,11 @@ const GeneratorPage = () => {
                         <div className="icon">🔓</div>
                     </div>
                     
-                    {/* Текстова інформація */}
                     <div className="color-info">
                         <span className="color-hex">{color.hex}</span>
                         <span className="color-name">Custom Mix</span>
                     </div>
 
-                    {/* Кнопка "+" на межі колонок */}
                     {index < colors.length - 1 && (
                         <div className="add-divider">
                             <button 

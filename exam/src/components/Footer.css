@@ -35,25 +35,23 @@
     align-items: flex-start;
 }
 
-/* Стиль для кожного пункту меню */
 .footer-link {
     display: block;
-    width: fit-content; /* Щоб padding працював коректно */
+    width: fit-content; 
     font-size: 15px;
     color: #444;
-    padding: 4px 8px;    /* Відступи для фону */
-    margin-left: -8px;   /* Компенсація паддінгу, щоб текст залишався в лінію */
+    padding: 4px 8px;   
+    margin-left: -8px;  
     margin-bottom: 8px;
-    border-radius: 6px;  /* Закруглення фону як на скріншоті */
+    border-radius: 6px;  
     cursor: pointer;
     transition: all 0.2s ease;
     white-space: nowrap;
 }
 
-/* Ефект при наведенні — саме те, що ви просили */
 .footer-link:hover {
-    background-color: #f0f0f0; /* Світло-сірий фон */
-    color: #000;              /* Текст стає чорним */
+    background-color: #f0f0f0; 
+    color: #000;             
 }
 
 .footer-bottom {

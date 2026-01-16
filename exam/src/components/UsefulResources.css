@@ -21,7 +21,6 @@
 
 .resources-grid {
     display: grid;
-    /* Автоматичне підлаштування кількості колонок під ширину екрана */
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 24px;
 }
