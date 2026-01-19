@@ -8,7 +8,7 @@ const LoginPage = () => {
       <div className="auth-form-side">
         <div className="auth-content">
           <h1>Hello!</h1>
-          <p>Use your email or another service to continue with Coolors.</p>
+          <p>Use your email or another service to continue <br /> with Coolors.</p>
           
           <button className="btn-auth btn-social">
             <span>G</span> Continue with Google

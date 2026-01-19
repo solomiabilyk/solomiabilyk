@@ -11,9 +11,7 @@
 }
 
 @keyframes letter-shake {
-  0% { transform: skewX(0deg); color: var(--default-color); }
-  25% { transform: skewX(-10deg); }
-  50% { transform: skewX(10deg); color: var(--color); }
-  75% { transform: skewX(-15deg); } 
-  100% { transform: skewX(0deg); color: var(--default-color); }
+  0% { color: var(--default-color); }
+  50% { color: var(--color); }
+  100% { color: var(--default-color); }
 }

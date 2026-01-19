@@ -36,7 +36,7 @@ const SignupPage = () => {
                 userSelect: 'none' 
               }}
             >
-              {showPassword ? '👁️' : '🔒'} 
+              {showPassword ? '👁️' : '👁️'} 
             </span>
         </div>
 
