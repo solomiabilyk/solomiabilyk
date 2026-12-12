@@ -45,17 +45,6 @@ Most of my code is in **Python**: backends, APIs, automation and data. I put a f
 <img src="https://skillicons.dev/icons?i=python,fastapi,flask,js,react,nodejs,html,css,postgres,git,github,vscode&theme=dark&perline=12" alt="Tech stack"/>
 </div>
 
-<img src="assets/divider.svg" width="100%"/>
-
-<h3 align="center">📊 GitHub stats</h3>
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=solomiabilyk&show_icons=true&hide_border=true&bg_color=0A0303&title_color=FF2A1A&icon_color=FF2A1A&text_color=FFD6D0&ring_color=FF2A1A" alt="GitHub stats"/>
-<img height="170" src="https://streak-stats.demolab.com?user=solomiabilyk&hide_border=true&background=0A0303&ring=FF2A1A&fire=FF2A1A&currStreakLabel=FF2A1A&sideLabels=E6E6E6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B&stroke=2A2A2A" alt="GitHub streak"/>
-</div>
-
-<br/>
-
 <div align="center">
 <sub>Built with ❤️ and a lot of coffee · <b style="color:#FF2A1A">Solomia Bilyk</b></sub>
 </div>
