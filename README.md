@@ -2,11 +2,11 @@
 
 <img src="assets/banner.jpg" width="100%" alt="Solomia Bilyk — Full Stack Developer"/>
 
-<a href="mailto:solomiabilik98@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0A0303?style=for-the-badge&logo=gmail&logoColor=FF2A1A" alt="Gmail"/></a>
-<a href="https://instagram.com/solomia__b"><img src="https://img.shields.io/badge/INSTAGRAM-0A0303?style=for-the-badge&logo=instagram&logoColor=FF2A1A" alt="Instagram"/></a>
-<a href="https://t.me/solomia_bk"><img src="https://img.shields.io/badge/TELEGRAM-0A0303?style=for-the-badge&logo=telegram&logoColor=FF2A1A" alt="Telegram"/></a>
+<a href="mailto:solomiabilik98@gmail.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Gmail"/></a>
+<a href="https://instagram.com/solomia__b"><img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram"/></a>
+<a href="https://t.me/solomia_bk"><img src="https://img.shields.io/badge/TELEGRAM-000000?style=for-the-badge&logo=telegram&logoColor=FFFFFF" alt="Telegram"/></a>
 
-<a href="https://github.com/solomiabilyk"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=22&duration=1&pause=2600&color=FF2A1A&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;From+idea+to+MVP+in+a+weekend;Hackathons+%E2%80%A2+Startups+%E2%80%A2+Side+projects;Python+on+the+back%2C+React+on+the+front" alt="Typing SVG"/></a>
+<a href="https://github.com/solomiabilyk"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=22&duration=1&pause=2600&color=F0A064&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;From+idea+to+MVP+in+a+weekend;Hackathons+%E2%80%A2+Startups+%E2%80%A2+Side+projects;Python+on+the+back%2C+React+on+the+front" alt="Typing SVG"/></a>
 
 </div>
 
@@ -35,13 +35,5 @@ Most of my code is in **Python**: backends, APIs, automation and data. I put a f
 </td>
 </tr>
 </table>
-
-<img src="assets/divider.svg" width="100%"/>
-
-<br/>
-
-<div align="center">
-<sub>Built with ❤️ and a lot of coffee · <b style="color:#FF2A1A">Solomia Bilyk</b></sub>
-</div>
 
 <img src="assets/divider.svg" width="100%"/>

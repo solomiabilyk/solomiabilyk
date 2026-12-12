@@ -1,15 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 16" width="1280" height="16">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" width="1280" height="24">
 <defs>
 <linearGradient id="g" x1="0" x2="1" spreadMethod="repeat">
-<stop offset="0" stop-color="#FF2A1A"/><stop offset=".5" stop-color="#0A0303"/><stop offset="1" stop-color="#FF2A1A"/>
-<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="6s" repeatCount="indefinite"/>
+<stop offset="0" stop-color="#1a0b05"/><stop offset=".18" stop-color="#8a3a10"/><stop offset=".34" stop-color="#e06a2a"/><stop offset=".46" stop-color="#f6c9a0"/><stop offset=".52" stop-color="#fff3e3"/><stop offset=".6" stop-color="#f0a064"/><stop offset=".76" stop-color="#c4561c"/><stop offset=".9" stop-color="#5a230a"/><stop offset="1" stop-color="#1a0b05"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="7s" repeatCount="indefinite"/>
 </linearGradient>
-<linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<mask id="m"><rect width="1280" height="16" fill="url(#f)"/></mask>
-<filter id="b" x="0" y="-200%" width="100%" height="500%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="b" x="-2%" y="-100%" width="104%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
 </defs>
-<g mask="url(#m)">
-<rect x="0" y="6" width="1280" height="4" fill="url(#g)" filter="url(#b)" opacity=".7"/>
-<rect x="0" y="7" width="1280" height="2" rx="1" fill="url(#g)"/>
-</g>
+<rect x="0" y="6" width="1280" height="12" rx="6" fill="url(#g)" filter="url(#b)" opacity=".6"/>
+<rect x="0" y="8" width="1280" height="8" rx="4" fill="url(#g)"/>
 </svg>
